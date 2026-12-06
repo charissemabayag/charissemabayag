@@ -9,11 +9,36 @@
 
 ## About Me
 
-I am a Philippines-based professional with over a decade of experience across quality assurance, technical support, customer service, business operations, and digital marketing.
+I am a Philippines-based professional with over a decade of experience across customer service, quality assurance, technical support, business operations, and digital marketing.
 
 My professional background combines analytical thinking, communication, technical troubleshooting, and operational leadership.
 
-I am currently expanding my expertise into artificial intelligence, with a particular interest in AI response evaluation, language quality, prompt engineering, and human-AI interaction.
+I am currently applying these transferable skills to AI response evaluation, language quality assessment, data accuracy, and human-AI interaction through independent, hands-on projects.
+
+## Featured Project
+
+### AI Response Evaluation & Quality Assessment
+
+![Status](https://img.shields.io/badge/Status-Completed-2E7D32)
+![Cases](https://img.shields.io/badge/Evaluation_Cases-8-172B4D)
+![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Tagalog-0077B5)
+
+An independent, AI-assisted portfolio project demonstrating structured evaluation, analytical judgment, error identification, and continuous quality improvement.
+
+**Project highlights:**
+
+- Eight structured AI evaluation exercises
+- Evaluation rubric and scoring methodology
+- Factual accuracy and instruction adherence
+- Source grounding and unsupported claim detection
+- Pairwise comparison and preference ranking
+- English–Tagalog linguistic assessment
+- Structured evaluation dataset
+- Detailed case studies and analytical findings
+
+The project preserves original human assessments alongside AI-assisted reviewer feedback, including documented corrections and learning outcomes.
+
+[**View Full Project →**](https://github.com/charissemabayag/ai-response-evaluation)
 
 ## Professional Expertise
 
@@ -36,28 +61,6 @@ I am currently expanding my expertise into artificial intelligence, with a parti
 - Conversational AI Testing
 - Human-AI Interaction
 - AI Content Accuracy and Relevance
-
-## Independent AI Projects
-
-I am currently developing a collection of practical projects demonstrating my approach to AI evaluation, structured reasoning, language quality, and data accuracy.
-
-Upcoming projects:
-
-## Completed Projects
-
-### AI Response Evaluation & Quality Assessment
-
-An independent, AI-assisted portfolio project featuring:
-
-- Eight structured AI evaluation exercises
-- Evaluation rubric and scoring methodology
-- Factual accuracy and instruction adherence
-- Source grounding and unsupported claim detection
-- Pairwise response comparison
-- English–Tagalog linguistic assessment
-- Evaluation dataset, case studies, and analytical findings
-
-[View Full Project](https://github.com/charissemabayag/ai-response-evaluation)
 
 ## Professional Values
 
