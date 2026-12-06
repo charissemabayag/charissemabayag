@@ -43,13 +43,21 @@ I am currently developing a collection of practical projects demonstrating my ap
 
 Upcoming projects:
 
-- AI Response Evaluation Framework
-- Prompt Engineering Case Studies
-- English-Tagalog Language Evaluation
-- AI Hallucination Detection
-- Data Annotation and Classification
-- Conversational AI Quality Assessment
-- Software QA Test Cases
+## Completed Projects
+
+### AI Response Evaluation & Quality Assessment
+
+An independent, AI-assisted portfolio project featuring:
+
+- Eight structured AI evaluation exercises
+- Evaluation rubric and scoring methodology
+- Factual accuracy and instruction adherence
+- Source grounding and unsupported claim detection
+- Pairwise response comparison
+- English–Tagalog linguistic assessment
+- Evaluation dataset, case studies, and analytical findings
+
+[View Full Project](https://github.com/charissemabayag/ai-response-evaluation)
 
 ## Professional Values
 
